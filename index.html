@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Atendimento de BPC/LOAS | Rufino &amp; Della Giustina Advocacia</title>
+<meta name="description" content="Como o escritório Rufino &amp; Della Giustina Advocacia trata os dados de quem procura atendimento sobre BPC/LOAS pelo WhatsApp, nos termos da Lei 13.709/2018 (LGPD).">
+<meta name="robots" content="index,follow">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23141210'/%3E%3Ctext x='50' y='68' font-family='Georgia,serif' font-size='60' text-anchor='middle' fill='%23b87333'%3ER%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --charcoal-900:#141210;
+    --charcoal-800:#1c1a17;
+    --charcoal-700:#26221e;
+    --copper:#b87333;
+    --copper-light:#d19560;
+    --copper-dark:#8f5724;
+    --cream:#f5f0e6;
+    --cream-2:#ebe4d4;
+    --paper:#fffdf9;
+    --ink:#1a1714;
+    --muted:#6b645b;
+    --line:rgba(184,115,51,.25);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:Helvetica,Arial,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.65;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--copper-dark)}
+  a:hover{color:var(--copper)}
+
+  /* TOPO */
+  nav{
+    position:sticky;top:0;z-index:10;
+    padding:16px 5vw;
+    background:rgba(20,18,16,.94);
+    border-bottom:1px solid rgba(184,115,51,.15);
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+  }
+  .logo{
+    font-family:Georgia,'Times New Roman',serif;
+    font-weight:600;font-size:19px;letter-spacing:.02em;
+    color:var(--cream);text-decoration:none;white-space:nowrap;
+  }
+  .logo .amp{color:var(--copper);font-style:italic;font-weight:400;margin:0 2px}
+  .nav-link{
+    color:var(--copper-light);text-decoration:none;font-size:13px;letter-spacing:.03em;
+    border:1px solid var(--copper);border-radius:999px;padding:8px 18px;white-space:nowrap;
+    transition:background .3s,color .3s;
+  }
+  .nav-link:hover{background:var(--copper);color:var(--cream)}
+
+  /* CAPA */
+  .capa{
+    background:
+      radial-gradient(ellipse at 15% 20%, rgba(184,115,51,.18), transparent 55%),
+      radial-gradient(ellipse at 85% 80%, rgba(184,115,51,.10), transparent 55%),
+      var(--charcoal-900);
+    color:var(--cream);
+    padding:72px 5vw 64px;
+  }
+  .capa-inner{max-width:860px;margin:0 auto}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:12px;letter-spacing:.25em;text-transform:uppercase;
+    color:var(--copper-light);margin-bottom:24px;
+  }
+  .eyebrow::before{content:"";width:30px;height:1px;background:var(--copper)}
+  .capa h1{
+    font-family:Georgia,'Times New Roman',serif;
+    font-weight:300;font-size:clamp(36px,6vw,64px);
+    line-height:1.05;letter-spacing:-.01em;margin-bottom:18px;
+  }
+  .capa h1 em{font-style:italic;font-weight:400;color:var(--copper-light)}
+  .capa p.lede{font-size:clamp(16px,1.5vw,19px);color:rgba(245,240,230,.8);font-weight:300;max-width:60ch}
+  .meta{
+    margin-top:30px;display:flex;flex-wrap:wrap;gap:10px 28px;
+    font-size:13px;letter-spacing:.04em;color:rgba(245,240,230,.6);
+  }
+  .meta strong{color:var(--copper-light);font-weight:500}
+
+  /* CONTEÚDO */
+  main{max-width:860px;margin:0 auto;padding:56px 5vw 72px}
+  .sumario{
+    background:var(--paper);border:1px solid var(--cream-2);border-radius:14px;
+    padding:22px 26px;margin-bottom:48px;
+  }
+  .sumario h2{font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+  .sumario ol{columns:2;column-gap:32px;padding-left:20px;font-size:15px}
+  .sumario li{margin:3px 0;break-inside:avoid}
+  .sumario a{text-decoration:none}
+  .sumario a:hover{text-decoration:underline}
+  @media(max-width:640px){.sumario ol{columns:1}}
+
+  section{margin-bottom:52px;scroll-margin-top:84px}
+  section h2{
+    font-family:Georgia,'Times New Roman',serif;
+    font-weight:400;font-size:clamp(25px,3vw,32px);line-height:1.2;
+    margin-bottom:16px;color:var(--charcoal-700);
+    display:flex;gap:14px;align-items:baseline;
+  }
+  section h2 .num{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.15em;color:var(--copper);font-weight:600}
+  p{margin:0 0 14px}
+  ul,ol{margin:0 0 14px 22px}
+  li{margin:6px 0}
+  strong{font-weight:600}
+
+  .tabela{overflow-x:auto;margin:18px 0 18px;border-radius:12px;border:1px solid var(--cream-2);background:var(--paper)}
+  table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.5}
+  th{
+    text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--cream);background:var(--charcoal-700);font-weight:600;padding:12px 16px;
+  }
+  td{padding:12px 16px;border-top:1px solid var(--cream-2);vertical-align:top}
+  tr:nth-child(even) td{background:rgba(235,228,212,.35)}
+  td:first-child{font-weight:500;min-width:180px}
+
+  .destaque{
+    background:var(--paper);border-left:3px solid var(--copper);
+    border-radius:0 12px 12px 0;padding:16px 20px;margin:18px 0;
+  }
+  .alerta{
+    background:#fbf1e6;border:1px solid rgba(184,115,51,.35);
+    border-radius:12px;padding:18px 22px;margin:18px 0;
+  }
+  .assinatura{
+    margin-top:56px;padding-top:28px;border-top:1px solid var(--line);
+    font-size:15px;color:var(--muted);
+  }
+  .assinatura strong{color:var(--ink)}
+
+  /* RODAPÉ */
+  footer{background:var(--charcoal-900);color:rgba(245,240,230,.72);padding:56px 5vw 28px;font-size:14px}
+  .footer-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
+  .logo-big{font-family:Georgia,'Times New Roman',serif;font-size:24px;color:var(--cream);display:block;margin-bottom:12px}
+  .logo-big .amp{color:var(--copper);font-style:italic}
+  footer h5{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--copper-light);margin-bottom:14px;font-weight:600}
+  footer ul{list-style:none;margin:0}
+  footer li{margin:6px 0}
+  footer a{color:rgba(245,240,230,.85);text-decoration:none}
+  footer a:hover{color:var(--copper-light)}
+  .footer-bottom{
+    max-width:1100px;margin:40px auto 0;padding-top:20px;border-top:1px solid rgba(184,115,51,.18);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:12.5px;color:rgba(245,240,230,.5);
+  }
+  @media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:28px}}
+
+  @media print{
+    nav,.sumario{display:none}
+    .capa{background:none;color:var(--ink);padding:0 0 20px}
+    .capa p.lede,.meta{color:var(--muted)}
+    body{background:#fff}
+    footer{background:none;color:var(--ink)}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="https://www.rufinoedellagiustina.com.br">Rufino <span class="amp">&amp;</span> Della Giustina</a>
+  <a class="nav-link" href="https://www.rufinoedellagiustina.com.br">Site do escritório</a>
+</nav>
+
+<header class="capa">
+  <div class="capa-inner">
+    <div class="eyebrow">Lei Geral de Proteção de Dados</div>
+    <h1>Política de <em>Privacidade</em></h1>
+    <p class="lede">Atendimento de BPC/LOAS. Esta política explica como o escritório Rufino &amp; Della Giustina trata os dados de quem nos procura pelo WhatsApp, a partir dos nossos anúncios, para saber se tem direito ao BPC/LOAS.</p>
+    <div class="meta">
+      <span>Vigente desde <strong>14 de dezembro de 2026</strong></span>
+      <span>OAB/SC 30.868 &nbsp;·&nbsp; OAB/SC 24.595</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <aside class="sumario" aria-label="Nesta página">
+    <h2>Nesta página</h2>
+    <ol>
+      <li><a href="#quem">Quem cuida dos seus dados</a></li>
+      <li><a href="#dados">Quais dados coletamos</a></li>
+      <li><a href="#uso">Para que usamos e com que base legal</a></li>
+      <li><a href="#ia">Inteligência artificial no atendimento</a></li>
+      <li><a href="#compartilhamento">Com quem compartilhamos</a></li>
+      <li><a href="#prazo">Por quanto tempo guardamos</a></li>
+      <li><a href="#representados">Crianças, adolescentes e pessoas representadas</a></li>
+      <li><a href="#direitos">Seus direitos e como pedir</a></li>
+      <li><a href="#seguranca">Segurança e o que nunca pedimos</a></li>
+      <li><a href="#vigencia">Alterações e vigência</a></li>
+    </ol>
+  </aside>
+
+  <section id="quem">
+    <h2><span class="num">01</span>Quem cuida dos seus dados</h2>
+    <p>Quem decide como seus dados são usados é a sociedade de advogados <strong>Rufino &amp; Della Giustina Advocacia e Assessoria Jurídica</strong>, CNPJ 33.344.436/0001-57, com sede na Rodovia SC-370, nº 4777, Bairro São Martinho, Tubarão/SC.</p>
+    <div class="tabela"><table>
+      <thead><tr><th>Para falar sobre</th><th>Contato</th></tr></thead>
+      <tbody>
+        <tr><td>Seus dados e esta política</td><td><a href="mailto:rufinoedellagiustina@gmail.com">rufinoedellagiustina@gmail.com</a></td></tr>
+        <tr><td>Encarregado de proteção de dados</td><td><strong>Thiago Goulart Rufino</strong>, pelo e-mail <a href="mailto:rufinoedellagiustina@gmail.com">rufinoedellagiustina@gmail.com</a></td></tr>
+        <tr><td>Atendimento iniciado pelo anúncio</td><td>WhatsApp (48) 99639-7952</td></tr>
+        <tr><td>Atendimento de quem já é cliente</td><td>WhatsApp (48) 3632-3328</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="dados">
+    <h2><span class="num">02</span>Quais dados coletamos</h2>
+    <p>Só pedimos o que é preciso para saber se o BPC é possível e, se você contratar, para fazer o pedido. Os dados de saúde e de deficiência são dados pessoais sensíveis (LGPD, art. 5º, II) e só são pedidos depois do seu consentimento.</p>
+    <div class="tabela"><table>
+      <thead><tr><th>Dado</th><th>De quem</th><th>Quando</th></tr></thead>
+      <tbody>
+        <tr><td>Nome, telefone e cidade</td><td>De quem conversa conosco</td><td>No primeiro contato</td></tr>
+        <tr><td>Qual anúncio trouxe você até nós</td><td>De quem clicou no anúncio</td><td>No primeiro contato</td></tr>
+        <tr><td>Idade, deficiência ou doença, laudos e receitas</td><td>Do beneficiário</td><td>Na conversa de avaliação, depois do consentimento</td></tr>
+        <tr><td>Quem mora na casa, a renda de cada um e os benefícios que recebem</td><td>Do beneficiário e da família</td><td>Na conversa de avaliação</td></tr>
+        <tr><td>Gastos com remédios, fraldas, consultas, alimentação especial e centro-dia que o SUS não fornece</td><td>Do beneficiário</td><td>Na conversa de avaliação</td></tr>
+        <tr><td>Folha do CadÚnico, carta e número de protocolo do INSS</td><td>Do beneficiário</td><td>Na conversa de avaliação</td></tr>
+        <tr><td>Se já há advogado ou pedido em andamento no INSS</td><td>Do beneficiário</td><td>Na conversa de avaliação</td></tr>
+        <tr><td>Documentos pessoais e dados do representante legal</td><td>De quem assina o contrato</td><td>Na contratação</td></tr>
+        <tr><td>Assinatura eletrônica e os registros técnicos dela (data, hora e aparelho)</td><td>De quem assina o contrato</td><td>Na assinatura</td></tr>
+        <tr><td>Palavra secreta antifraude</td><td>De quem assina o contrato</td><td>Depois da assinatura, numa ligação que você faz ao telefone fixo do escritório</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="uso">
+    <h2><span class="num">03</span>Para que usamos e com que base legal</h2>
+    <p>Cada uso tem uma base na Lei Geral de Proteção de Dados (Lei 13.709/2018). Não vendemos dados e não usamos dados de saúde para direcionar anúncios.</p>
+    <div class="tabela"><table>
+      <thead><tr><th>Para que usamos</th><th>Base legal na LGPD</th></tr></thead>
+      <tbody>
+        <tr><td>Responder sua mensagem e explicar como funciona o BPC</td><td>Procedimentos antes de um contrato, a seu pedido (art. 7º, V)</td></tr>
+        <tr><td>Avaliar saúde, deficiência e renda da família para saber se o pedido tem chance</td><td>Seu consentimento específico e destacado (art. 11, I)</td></tr>
+        <tr><td>Preparar a proposta de honorários e o contrato</td><td>Procedimentos antes do contrato e execução dele (art. 7º, V)</td></tr>
+        <tr><td>Fazer o pedido ao INSS, acompanhar a ação judicial e guardar o processo</td><td>Exercício regular de direitos em processo (art. 11, II, "d", e art. 7º, VI)</td></tr>
+        <tr><td>Cobrar honorários e prestar contas</td><td>Execução do contrato e exercício regular de direitos (art. 7º, V e VI)</td></tr>
+        <tr><td>Proteger você contra golpes com o nome do escritório, pela palavra secreta</td><td>Execução do contrato (art. 7º, V)</td></tr>
+        <tr><td>Cumprir obrigações fiscais e da OAB</td><td>Obrigação legal ou regulatória (art. 7º, II)</td></tr>
+        <tr><td>Contar quantas conversas cada anúncio trouxe, sem dados de saúde</td><td>Legítimo interesse do escritório (art. 7º, IX)</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="ia">
+    <h2><span class="num">04</span>Inteligência artificial no atendimento</h2>
+    <p>Usamos inteligência artificial em duas etapas, e nenhum contrato é enviado sem que um advogado confira o caso.</p>
+    <ol>
+      <li><strong>Conversa no WhatsApp:</strong> o primeiro atendimento é feito por um assistente de inteligência artificial, que se apresenta como tal. Ele explica o BPC, faz as perguntas da avaliação e recebe os documentos.</li>
+      <li><strong>Análise do caso:</strong> um segundo sistema de inteligência artificial (Claude, da empresa Anthropic) lê a conversa e os documentos e classifica o caso em uma de três situações: pronto para proposta, precisa de atendimento por pessoa, ou sem os requisitos neste momento.</li>
+    </ol>
+    <div class="destaque">
+      <p>Quando a análise conclui que o caso não tem os requisitos, você recebe uma orientação por escrito. Se discordar, pode pedir que um advogado revise a conclusão, sem custo. É o seu direito de revisão de decisões tomadas só por meio automatizado (LGPD, art. 20).</p>
+      <p style="margin:0">A inteligência artificial pode errar. Por isso ela não promete resultado, não dá a palavra final sobre o seu caso e não substitui a avaliação de um advogado.</p>
+    </div>
+  </section>
+
+  <section id="compartilhamento">
+    <h2><span class="num">05</span>Com quem compartilhamos</h2>
+    <p>Seus dados só vão para quem precisa deles para o atendimento ou para o processo.</p>
+    <div class="tabela"><table>
+      <thead><tr><th>Quem</th><th>Para quê</th></tr></thead>
+      <tbody>
+        <tr><td>HighLevel (GHL)</td><td>Conversa no WhatsApp, cadastro, assistente de inteligência artificial e assinatura do contrato</td></tr>
+        <tr><td>Meta (WhatsApp, Facebook e Instagram)</td><td>Troca de mensagens e exibição dos anúncios</td></tr>
+        <tr><td>Anthropic (Claude)</td><td>Análise da conversa e dos documentos</td></tr>
+        <tr><td>Google (Google Drive)</td><td>Guarda da pasta de quem contratou</td></tr>
+        <tr><td>Tramitação Inteligente e Projuris</td><td>Organização do processo, prazos e cálculos</td></tr>
+        <tr><td>ChatCenter</td><td>Atendimento pelo WhatsApp de quem já é cliente</td></tr>
+        <tr><td>Previdas</td><td>Parecer médico, somente se você pedir e autorizar</td></tr>
+        <tr><td>Banco e plataforma de cobrança</td><td>Débito automático dos honorários, somente se você autorizar: nome, CPF, dados da conta e valores e datas dos débitos</td></tr>
+        <tr><td>INSS e Justiça Federal ou Estadual</td><td>Pedido do benefício e ação judicial</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>Envio para fora do Brasil.</strong> HighLevel, Meta, Anthropic e Google podem guardar ou processar dados em servidores fora do Brasil, por exemplo nos Estados Unidos. Antes de qualquer pergunta sobre saúde, pedimos o seu consentimento específico e destacado para esse envio, informando o caráter internacional dele (LGPD, art. 33, VIII). Para quem contrata, o envio também é necessário para executar o contrato e exercer seus direitos no processo (art. 33, IX). Sem esse consentimento, a conversa pelo WhatsApp não continua, e combinamos outra forma de atendimento.</p>
+  </section>
+
+  <section id="prazo">
+    <h2><span class="num">06</span>Por quanto tempo guardamos</h2>
+    <p>Guardamos cada dado só pelo tempo necessário; depois, ele é apagado.</p>
+    <div class="tabela"><table>
+      <thead><tr><th>Situação</th><th>Por quanto tempo</th></tr></thead>
+      <tbody>
+        <tr><td>Você conversou, mas não contratou</td><td>Dados de saúde, de renda e documentos são apagados em até 90 dias depois da última mensagem</td></tr>
+        <tr><td>Você pediu para não receber mais mensagens</td><td>Guardamos só o nome e o telefone, numa lista de bloqueio, para não escrever de novo</td></tr>
+        <tr><td>Você contratou</td><td>Durante todo o pedido ou processo e por 5 anos depois do fim, prazo para cobrança de honorários e prestação de contas (Lei 8.906/1994, arts. 25 e 25-A)</td></tr>
+        <tr><td>Dados exigidos por lei, como os fiscais</td><td>Pelo prazo que a lei determinar</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="representados">
+    <h2><span class="num">07</span>Crianças, adolescentes e pessoas representadas</h2>
+    <p>Muitos pedidos de BPC são de crianças ou de adultos que precisam de um representante. Nesses casos:</p>
+    <ul>
+      <li><strong>Criança ou adolescente:</strong> conversamos com o pai, a mãe ou o responsável legal, que dá o consentimento em nome dela (LGPD, art. 14, §1º). Todo uso dos dados segue o melhor interesse da criança ou do adolescente (art. 14 e Enunciado CD/ANPD nº 1/2023).</li>
+      <li><strong>Adulto com representante:</strong> quem conversa e assina é o curador ou o representante legal, e também tratamos os dados dele para o contrato e a procuração.</li>
+      <li><strong>Familiares que moram na casa:</strong> a renda de cada morador entra na conta que a lei exige para o BPC (Lei 8.742/1993, art. 20). Usamos esses dados só para essa conta. Pedimos a quem nos passa essas informações que avise os familiares.</li>
+    </ul>
+  </section>
+
+  <section id="direitos">
+    <h2><span class="num">08</span>Seus direitos e como pedir</h2>
+    <p>A qualquer momento, você pode pedir, sem custo (LGPD, art. 18):</p>
+    <ul>
+      <li>confirmação de que tratamos seus dados e acesso a eles;</li>
+      <li>correção de dados errados, incompletos ou desatualizados;</li>
+      <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desacordo com a lei;</li>
+      <li>portabilidade dos dados;</li>
+      <li>informação sobre com quem compartilhamos;</li>
+      <li>eliminação dos dados tratados com o seu consentimento, e a revogação desse consentimento;</li>
+      <li>revisão, por um advogado, da análise feita pela inteligência artificial (art. 20).</li>
+    </ul>
+    <p><strong>Como pedir:</strong> pelo e-mail <a href="mailto:rufinoedellagiustina@gmail.com">rufinoedellagiustina@gmail.com</a> ou pelo WhatsApp em que você foi atendido. Para parar de receber mensagens, basta escrever que não quer mais contato.</p>
+    <p><strong>Prazo da resposta:</strong> a confirmação e o acesso saem na hora, em formato simplificado, ou em até 15 dias, por declaração completa (art. 19). Se o pedido for feito por outra pessoa, pedimos o documento que mostre que ela representa você. Você também pode reclamar à Agência Nacional de Proteção de Dados (ANPD).</p>
+  </section>
+
+  <section id="seguranca">
+    <h2><span class="num">09</span>Segurança e o que nunca pedimos</h2>
+    <p>Só os advogados e a equipe que trabalham no seu caso acessam seus dados, com login individual. Se houver um incidente de segurança que possa causar risco ou dano relevante, avisamos você e a ANPD (LGPD, art. 48).</p>
+    <p>A palavra secreta antifraude que você registra conosco por telefone fica guardada só na pasta do seu caso, fora do WhatsApp e dos sistemas de atendimento.</p>
+    <div class="alerta">
+      <p><strong>Nunca pedimos:</strong></p>
+      <ul>
+        <li>a senha do gov.br, do banco ou do cartão;</li>
+        <li>códigos que chegam por SMS ou e-mail;</li>
+        <li>qualquer pagamento antes de o contrato estar assinado.</li>
+      </ul>
+      <p style="margin:0">O único pagamento antecipado possível é o do parecer médico, que é opcional, custa de R$ 200,00 a R$ 247,00 e é pago por Pix diretamente à Previdas, somente depois do contrato assinado. Se alguém pedir outra coisa em nosso nome, não envie e ligue para <a href="tel:+554836323328">(48) 3632-3328</a>.</p>
+    </div>
+  </section>
+
+  <section id="vigencia">
+    <h2><span class="num">10</span>Alterações e vigência</h2>
+    <p>Esta política vale a partir de <strong>14 de dezembro de 2026</strong>. Se ela mudar de forma relevante, avisamos pelo WhatsApp quem estiver em atendimento, e a versão mais recente fica sempre nesta página.</p>
+  </section>
+
+  <div class="assinatura">
+    <p><strong>Rufino &amp; Della Giustina Advocacia e Assessoria Jurídica</strong> — Tubarão/SC</p>
+    <p style="margin:0">Thiago Goulart Rufino — OAB/SC 30.868 &nbsp;·&nbsp; Jian Della Giustina — OAB/SC 24.595</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <span class="logo-big">Rufino <span class="amp">&amp;</span> Della Giustina</span>
+      <p>Sociedade de Advocacia e Assessoria Jurídica. Especializada em Direito Previdenciário e Direito do Trabalho, com sede em Tubarão, Santa Catarina.</p>
+    </div>
+    <div>
+      <h5>Contato</h5>
+      <ul>
+        <li>Rodovia SC-370, nº 4777<br>Bairro São Martinho<br>Tubarão – SC</li>
+        <li style="margin-top:10px">WhatsApp (48) 99639-7952</li>
+        <li><a href="tel:+554836323328">Fixo (48) 3632-3328</a></li>
+        <li><a href="mailto:rufinoedellagiustina@gmail.com">rufinoedellagiustina@gmail.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>OAB</h5>
+      <ul>
+        <li>Thiago G. Rufino<br>OAB/SC 30.868</li>
+        <li style="margin-top:10px">Jian Della Giustina<br>OAB/SC 24.595</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Rufino &amp; Della Giustina Advocacia.</span>
+    <span>Provimento CFOAB 205/2021 — conteúdo informativo, sem captação de clientela.</span>
+  </div>
+</footer>
+
+</body>
+</html>
